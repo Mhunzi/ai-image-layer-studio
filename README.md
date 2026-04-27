@@ -1,5 +1,4 @@
-# AI Image Layer Studio
-
+<h1 align="center">🤖 AI Image Layer Studio</h1>
 <div align="center">
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
