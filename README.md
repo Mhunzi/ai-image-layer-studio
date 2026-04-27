@@ -85,7 +85,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/yourusername/ai-image-layer-studio.git
+git clone https://github.com/Mhunzi/ai-image-layer-studio.git
 cd ai-image-layer-studio
 ```
 
