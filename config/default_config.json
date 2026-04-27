@@ -1,0 +1,70 @@
+{
+  "models": {
+    "gpt_image_2": {
+      "name": "GPT Image 2 (DALL-E 3)",
+      "api_key": "",
+      "base_url": "https://api.openai.com/v1",
+      "timeout": 30,
+      "max_concurrent": 1,
+      "default_params": {
+        "size": "1024x1024",
+        "quality": "hd",
+        "n": 1,
+        "style": "vivid"
+      }
+    },
+    "gpt_4o": {
+      "name": "GPT-4o",
+      "api_key": "",
+      "base_url": "https://api.openai.com/v1",
+      "timeout": 30,
+      "max_concurrent": 1,
+      "default_params": {
+        "segmentation_precision": "high",
+        "layer_categories": 4,
+        "max_tokens": 4096
+      }
+    },
+    "claude_3_opus": {
+      "name": "Claude 3 Opus",
+      "api_key": "",
+      "organization_id": "",
+      "base_url": "https://api.anthropic.com",
+      "timeout": 40,
+      "max_concurrent": 1,
+      "default_params": {
+        "segmentation_precision": "medium-high",
+        "layer_categories": 5,
+        "max_tokens": 4096
+      }
+    },
+    "gemini_pro_vision": {
+      "name": "Gemini Pro Vision",
+      "api_key": "",
+      "base_url": "https://generativelanguage.googleapis.com",
+      "timeout": 20,
+      "max_concurrent": 5,
+      "default_params": {
+        "segmentation_precision": "medium",
+        "layer_categories": 4
+      }
+    }
+  },
+  "cache": {
+    "cache_dir": "./cache",
+    "retention_days": 7,
+    "auto_clear_on_exit": false
+  },
+  "processing": {
+    "max_concurrent_requests": 3,
+    "batch_mode": "parallel",
+    "max_image_size_mb": 10,
+    "supported_formats": ["png", "jpg", "jpeg", "webp"]
+  },
+  "ui": {
+    "theme": "light",
+    "language": "zh-CN",
+    "default_export_format": "png",
+    "default_export_quality": 100
+  }
+}
